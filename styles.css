@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 7px;
+  background: #202020;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+.page {
+  min-height: calc(100vh - 14px);
+  padding: 14px 18px 22px;
+  background: #fff;
+}
+
+h1,
+h2 {
+  width: fit-content;
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.top-section {
+  border: 1px solid #888;
+  padding: 14px 15px 16px;
+}
+
+.top-section p {
+  margin: 0 0 12px;
+  line-height: 1.16;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.image-section {
+  margin: 15px 6px 0;
+}
+
+.image-section h2,
+.trivia-section h2 {
+  margin-bottom: 16px;
+}
+
+.beagle-image {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: 232px;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 10px;
+}
+
+.image-section > a {
+  display: inline-block;
+}
+
+.image-credit {
+  margin: 4px 0 0;
+  color: #555;
+  font-size: 10px;
+}
+
+.trivia-section {
+  margin: 24px 6px 0;
+}
+
+.trivia-section h2 {
+  margin-bottom: 20px;
+}
+
+.trivia-section ol {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.trivia-section li {
+  padding-left: 1px;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 12px;
+  }
+
+  .top-section {
+    padding: 12px;
+  }
+
+  .trivia-section li {
+    line-height: 1.45;
+  }
+}
